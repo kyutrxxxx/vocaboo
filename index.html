@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VOCABOO pour Windows</title>
+<meta name="description" content="VOCABOO, le jeu pour apprendre un peu de tout avec BIMO. 15 matières, hors ligne, à télécharger gratuitement pour Windows.">
+<meta name="theme-color" content="#FFD24A">
+<link rel="icon" href="img/icone.png">
+<link rel="preload" href="fonts/young-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="cover">
+  <nav class="bar" aria-label="Navigation">
+    <a class="name" href="#top">VOCABOO</a>
+    <ul>
+      <li><a href="#article">Le jeu</a></li>
+      <li><a href="#extrait">Extrait</a></li>
+      <li><a href="#sommaire">Matières</a></li>
+    </ul>
+    <a class="bar-dl" href="#telecharger">Télécharger</a>
+  </nav>
+  <div class="cover-grid" id="top">
+    <h1>Curieux<br>de tout,<br>à petites doses.</h1>
+    <div class="cover-side">
+      <p>Les pharaons avant le café, la gamme de do après le dîner. VOCABOO fait tenir quinze matières dans des leçons de quatre ou cinq questions.</p>
+      <a class="button" href="https://github.com/kyutrxxxx/vocaboo/releases/download/v0.1.0/VOCABOO-Setup-0.1.0.exe" download>Télécharger pour Windows</a>
+      <p class="fine">Gratuit. Version <span data-release="version">0.1.0</span>, <span data-release="size">115 Mo</span>, Windows 10 ou 11 en 64 bits.</p>
+    </div>
+    <img class="cover-bimo" src="img/bimo-heureux.svg" alt="BIMO, petite créature orange à feuilles vertes, sourit" width="640" height="640">
+  </div>
+</header>
+
+<main id="contenu">
+
+<section class="article wrap" id="article">
+  <div class="article-grid">
+    <div>
+    <h2>On apprend mieux quand on ose se tromper</h2>
+    <div class="columns">
+      <p class="drop">Vous répondez, vous savez tout de suite. Si c’est juste, BIMO saute. Si c’est faux, une explication courte dit pourquoi, et la question revient à la fin de la leçon. Personne ne vous note devant les autres.</p>
+      <p>Chaque matière est un chemin de sable à travers la campagne. Trois leçons, un coffre à mi-parcours, puis un examen qui se réussit à partir de 70 %. Une étape terminée devient un bouclier doré, avec une à trois étoiles selon le score.</p>
+      <p>Les exercices changent sans cesse : remettre une phrase dans l’ordre, relier des paires, écrire la réponse, écouter une voix, choisir une image, battre un chronomètre. On ne s’installe pas dans un automatisme.</p>
+      <p>Cinq cœurs donnent le rythme. Une erreur en coûte un, et il s’en recharge un toutes les trente minutes. Les pièces gagnées servent à les récupérer plus vite. Rien ne s’achète avec de l’argent.</p>
+    </div>
+    </div>
+    <figure class="shot">
+      <img src="img/parcours.png" alt="Le parcours d’histoire : un chemin de sable avec une leçon terminée, une leçon à commencer, un coffre et des étapes verrouillées" width="840" height="1720" loading="lazy">
+      <figcaption>Le parcours d’histoire, une leçon terminée.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="extract" id="extrait">
+  <div class="wrap extract-grid">
+    <div class="extract-intro">
+      <h2>Trois questions, pour voir</h2>
+      <p>Elles viennent telles quelles du jeu. Prenez votre temps.</p>
+      <img id="quiz-bimo" src="img/bimo-concentre.svg" alt="" width="260" height="260">
+    </div>
+    <div class="quiz" id="quiz" aria-live="polite">
+      <noscript>Activez JavaScript pour jouer cet extrait, ou téléchargez le jeu.</noscript>
+    </div>
+  </div>
+</section>
+
+<section class="index wrap" id="sommaire">
+  <div class="index-head">
+    <h2>Au sommaire</h2>
+    <p>Quinze matières, quarante-cinq leçons et 181 questions, toutes de niveau débutant pour cette première édition. Chaque matière se termine par un examen.</p>
+  </div>
+  <ol class="toc">
+    <li style="--c:#1A78D1"><b>Mathématiques</b><span>Nombres et calculs, priorités opératoires, géométrie</span></li>
+    <li style="--c:#D62F52"><b>Français</b><span>Accords et conjugaison, homophones, vocabulaire</span></li>
+    <li style="--c:#7A3FC4"><b>Anglais</b><span>Salutations, les animaux, le présent simple</span></li>
+    <li style="--c:#B85600"><b>Espagnol</b><span>Saludos, los números, ser y estar</span></li>
+    <li style="--c:#9A5A18"><b>Histoire</b><span>Antiquité, Moyen Âge et Renaissance, époque contemporaine</span></li>
+    <li style="--c:#127650"><b>Géographie</b><span>Capitales, le monde physique, la France</span></li>
+    <li style="--c:#00758B"><b>Physique-chimie</b><span>États de la matière, électricité, atomes et lumière</span></li>
+    <li style="--c:#1F7A13"><b>Sciences et biologie</b><span>La cellule, le corps humain, les écosystèmes</span></li>
+    <li style="--c:#3451C9"><b>Informatique</b><span>Les bases, variables et conditions, le Web</span></li>
+    <li style="--c:#2B2D42"><b>Cybersécurité</b><span>Mots de passe, hameçonnage, bonnes pratiques</span></li>
+    <li style="--c:#946000"><b>Économie et finances</b><span>Notions de base, gérer son budget, banque et crédit</span></li>
+    <li style="--c:#8A6500"><b>Culture générale</b><span>Arts et lettres, sciences et monde, symboles</span></li>
+    <li style="--c:#B83C76"><b>Psychologie</b><span>Les émotions, mémoire et apprentissage, biais cognitifs</span></li>
+    <li style="--c:#BF2E63"><b>Art et créativité</b><span>Les couleurs, mouvements artistiques, composition</span></li>
+    <li style="--c:#5233C2"><b>Musique</b><span>Les notes, instruments, compositeurs</span></li>
+  </ol>
+</section>
+
+<section class="plates" aria-label="Captures d’écran">
+  <div class="wrap plates-grid">
+    <figure class="shot a">
+      <img src="img/correction.png" alt="Une bonne réponse : BIMO a des étoiles dans les yeux et une explication s’affiche" width="840" height="1720" loading="lazy">
+      <figcaption>La correction arrive avec son explication.</figcaption>
+    </figure>
+    <figure class="shot b">
+      <img src="img/missions.png" alt="Les missions du jour : gagner 30 XP, terminer 2 leçons, faire une leçon sans faute" width="840" height="1720" loading="lazy">
+      <figcaption>Trois missions, renouvelées chaque jour.</figcaption>
+    </figure>
+    <figure class="shot c">
+      <img src="img/profil.png" alt="Le profil : série, XP, leçons terminées, taux de réussite" width="840" height="1720" loading="lazy">
+      <figcaption>Le profil, ici avec un compte de démonstration.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="portrait wrap">
+  <div class="portrait-text">
+    <h2>BIMO, compagnon de révision</h2>
+    <p>Orange, rond, coiffé de trois feuilles. Il plisse les yeux quand vous réfléchissez, verse une larme quand vous ratez, et rebondit quand on le touche. En montant de niveau, vous débloquez pour lui des chapeaux, des lunettes, des tenues et des couleurs.</p>
+  </div>
+  <ul class="moods">
+    <li><img src="img/bimo-concentre.svg" alt="" width="200" height="200" loading="lazy">Concentré</li>
+    <li><img src="img/bimo-excite.svg" alt="" width="200" height="200" loading="lazy">Excité</li>
+    <li><img src="img/bimo-lunettes.svg" alt="" width="200" height="200" loading="lazy">À lunettes</li>
+  </ul>
+</section>
+
+<section class="download" id="telecharger">
+  <div class="wrap download-grid">
+    <div>
+      <h2>Télécharger VOCABOO</h2>
+      <a class="button light" href="https://github.com/kyutrxxxx/vocaboo/releases/download/v0.1.0/VOCABOO-Setup-0.1.0.exe" download>Installateur Windows</a>
+      <dl>
+        <div><dt>Version</dt><dd data-release="version">0.1.0</dd></div>
+        <div><dt>Taille</dt><dd data-release="size">115 Mo</dd></div>
+        <div><dt>Système</dt><dd>Windows 10 ou 11, 64 bits</dd></div>
+        <div><dt>Connexion</dt><dd>Inutile une fois installé</dd></div>
+        <div><dt>SHA-256</dt><dd class="sha" data-release="sha">f55b4fea3e6f62f47bc06afed2982280027f93e6bf1152d1ea83be71b216ce76</dd></div>
+      </dl>
+    </div>
+    <div class="steps">
+      <h3>Installation</h3>
+      <ol>
+        <li>Ouvrez le fichier téléchargé. Le jeu s’installe pour votre session et crée un raccourci sur le Bureau.</li>
+        <li>Windows peut afficher « Windows a protégé votre ordinateur », car cette version n’est pas encore signée numériquement. Vérifiez que le fichier vient bien de cette page, puis choisissez « Informations complémentaires » et « Exécuter quand même ».</li>
+        <li>Créez votre profil et choisissez une première matière.</li>
+      </ol>
+      <p class="fine">Pour vérifier le fichier, comparez son empreinte à celle affichée ici. Dans PowerShell :</p>
+      <code>Get-FileHash .\VOCABOO-Setup-<span data-release="version">0.1.0</span>.exe</code>
+    </div>
+  </div>
+</section>
+
+<section class="faq wrap">
+  <h2>Questions pratiques</h2>
+  <div class="faq-list">
+    <details><summary>Où est enregistrée ma progression ?</summary><p>Sur votre ordinateur uniquement. Cette version n’envoie pas votre compte en ligne : il ne se retrouve donc pas sur un autre appareil, et un mot de passe oublié ne peut pas être récupéré par e-mail.</p></details>
+    <details><summary>Puis-je jouer avec des amis ?</summary><p>Pas dans cette version. Le classement n’affiche que vos propres résultats, et l’onglet Amis n’est pas disponible hors ligne.</p></details>
+    <details><summary>L’anglais est lu avec un drôle d’accent, pourquoi ?</summary><p>Les exercices d’écoute utilisent les voix de Windows. Sans voix anglaise ou espagnole installée, Windows emploie la voix française. Vous pouvez en ajouter dans Paramètres, Heure et langue, Voix.</p></details>
+    <details><summary>Comment désinstaller le jeu ?</summary><p>Comme toute application, dans Paramètres, Applications. Votre progression reste sur l’ordinateur si vous le réinstallez plus tard.</p></details>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap">
+  <p class="foot-name">VOCABOO</p>
+  <p>Learn Something New Every Day.</p>
+  <p>Composé en Young Serif, Newsreader et Nunito. Ce site ne dépose aucun cookie.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
